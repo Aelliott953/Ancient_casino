@@ -1,0 +1,16 @@
+release/main.o
+release/database.o
+release/mainwindow.o
+release/loginwidget.o
+release/playerlobby.o
+release/profilewidget.o
+release/farklegame.o
+release/shutthebox.o
+release/adminpanel.o
+release/moc_mainwindow.o
+release/moc_loginwidget.o
+release/moc_playerlobby.o
+release/moc_profilewidget.o
+release/moc_farklegame.o
+release/moc_shutthebox.o
+release/moc_adminpanel.o

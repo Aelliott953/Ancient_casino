@@ -1,0 +1,16 @@
+debug/main.o
+debug/database.o
+debug/mainwindow.o
+debug/loginwidget.o
+debug/playerlobby.o
+debug/profilewidget.o
+debug/farklegame.o
+debug/shutthebox.o
+debug/adminpanel.o
+debug/moc_mainwindow.o
+debug/moc_loginwidget.o
+debug/moc_playerlobby.o
+debug/moc_profilewidget.o
+debug/moc_farklegame.o
+debug/moc_shutthebox.o
+debug/moc_adminpanel.o
